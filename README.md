@@ -4,8 +4,7 @@ Một file để Claude Code nói chuyện với mình bằng tiếng người.
 
 ## Chuyện là thế này
 
-Mình không phải lập trình viên. Mình có ý tưởng, mình để Claude viết code — cái mà bây giờ người ta gọi
-là vibecode.
+Mình không phải lập trình viên. Mình có ý tưởng, mình để Claude viết code.
 
 Rồi vấn đề đến: Claude làm xong, báo lại, mà mình đọc không hiểu gì.
 
